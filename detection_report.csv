@@ -1,0 +1,521 @@
+record_id,flagged,flagged_classes
+BR-00000,False,
+BR-00001,False,
+BR-00002,True,Unauthorized Operator Initials
+BR-00003,False,
+BR-00004,False,
+BR-00005,False,
+BR-00006,False,
+BR-00007,False,
+BR-00008,False,
+BR-00009,False,
+BR-00010,False,
+BR-00011,False,
+BR-00012,False,
+BR-00013,False,
+BR-00014,False,
+BR-00015,False,
+BR-00016,False,
+BR-00017,False,
+BR-00018,False,
+BR-00019,True,Duplicate Lot Number
+BR-00020,False,
+BR-00021,False,
+BR-00022,True,Missing Signature
+BR-00023,False,
+BR-00024,False,
+BR-00025,True,Date Out of Sequence;Duplicate Lot Number
+BR-00026,True,Duplicate Lot Number
+BR-00027,False,
+BR-00028,False,
+BR-00029,False,
+BR-00030,False,
+BR-00031,False,
+BR-00032,False,
+BR-00033,False,
+BR-00034,False,
+BR-00035,False,
+BR-00036,False,
+BR-00037,False,
+BR-00038,False,
+BR-00039,False,
+BR-00040,True,Quantity Out of Tolerance
+BR-00041,True,Unauthorized Operator Initials
+BR-00042,True,Quantity Out of Tolerance
+BR-00043,False,
+BR-00044,False,
+BR-00045,True,Duplicate Lot Number
+BR-00046,False,
+BR-00047,False,
+BR-00048,True,Date Out of Sequence
+BR-00049,False,
+BR-00050,True,Missing Signature
+BR-00051,False,
+BR-00052,True,Quantity Out of Tolerance
+BR-00053,False,
+BR-00054,False,
+BR-00055,False,
+BR-00056,False,
+BR-00057,False,
+BR-00058,True,Missing Field
+BR-00059,False,
+BR-00060,False,
+BR-00061,True,Duplicate Lot Number
+BR-00062,True,Duplicate Lot Number
+BR-00063,False,
+BR-00064,False,
+BR-00065,False,
+BR-00066,False,
+BR-00067,False,
+BR-00068,False,
+BR-00069,False,
+BR-00070,True,Duplicate Lot Number
+BR-00071,False,
+BR-00072,False,
+BR-00073,False,
+BR-00074,False,
+BR-00075,False,
+BR-00076,True,Missing Signature
+BR-00077,False,
+BR-00078,True,Unauthorized Operator Initials
+BR-00079,True,Duplicate Lot Number
+BR-00080,False,
+BR-00081,False,
+BR-00082,False,
+BR-00083,True,Date Out of Sequence
+BR-00084,False,
+BR-00085,False,
+BR-00086,False,
+BR-00087,False,
+BR-00088,False,
+BR-00089,True,Duplicate Lot Number
+BR-00090,False,
+BR-00091,False,
+BR-00092,False,
+BR-00093,False,
+BR-00094,True,Date Out of Sequence
+BR-00095,True,Duplicate Lot Number
+BR-00096,True,Duplicate Lot Number
+BR-00097,False,
+BR-00098,False,
+BR-00099,False,
+BR-00100,False,
+BR-00101,False,
+BR-00102,False,
+BR-00103,False,
+BR-00104,False,
+BR-00105,True,Quantity Out of Tolerance
+BR-00106,False,
+BR-00107,False,
+BR-00108,False,
+BR-00109,False,
+BR-00110,False,
+BR-00111,False,
+BR-00112,False,
+BR-00113,False,
+BR-00114,False,
+BR-00115,False,
+BR-00116,False,
+BR-00117,False,
+BR-00118,False,
+BR-00119,False,
+BR-00120,True,Date Out of Sequence
+BR-00121,False,
+BR-00122,False,
+BR-00123,False,
+BR-00124,False,
+BR-00125,False,
+BR-00126,False,
+BR-00127,False,
+BR-00128,False,
+BR-00129,False,
+BR-00130,False,
+BR-00131,False,
+BR-00132,False,
+BR-00133,False,
+BR-00134,True,Unauthorized Operator Initials
+BR-00135,False,
+BR-00136,True,Duplicate Lot Number
+BR-00137,False,
+BR-00138,False,
+BR-00139,False,
+BR-00140,False,
+BR-00141,True,Duplicate Lot Number
+BR-00142,False,
+BR-00143,False,
+BR-00144,False,
+BR-00145,True,Quantity Out of Tolerance
+BR-00146,False,
+BR-00147,False,
+BR-00148,False,
+BR-00149,False,
+BR-00150,True,Missing Field
+BR-00151,False,
+BR-00152,True,Missing Signature
+BR-00153,True,Date Out of Sequence
+BR-00154,False,
+BR-00155,False,
+BR-00156,False,
+BR-00157,False,
+BR-00158,True,Unauthorized Operator Initials
+BR-00159,False,
+BR-00160,False,
+BR-00161,False,
+BR-00162,True,Duplicate Lot Number
+BR-00163,False,
+BR-00164,False,
+BR-00165,False,
+BR-00166,False,
+BR-00167,True,Unauthorized Operator Initials
+BR-00168,False,
+BR-00169,True,Missing Field
+BR-00170,False,
+BR-00171,False,
+BR-00172,False,
+BR-00173,False,
+BR-00174,False,
+BR-00175,False,
+BR-00176,False,
+BR-00177,True,Missing Field
+BR-00178,True,Duplicate Lot Number
+BR-00179,False,
+BR-00180,True,Unauthorized Operator Initials
+BR-00181,False,
+BR-00182,False,
+BR-00183,True,Duplicate Lot Number
+BR-00184,True,Missing Field
+BR-00185,False,
+BR-00186,False,
+BR-00187,False,
+BR-00188,False,
+BR-00189,False,
+BR-00190,True,Date Out of Sequence
+BR-00191,False,
+BR-00192,True,Missing Signature
+BR-00193,False,
+BR-00194,True,Quantity Out of Tolerance
+BR-00195,False,
+BR-00196,False,
+BR-00197,False,
+BR-00198,False,
+BR-00199,False,
+BR-00200,False,
+BR-00201,False,
+BR-00202,False,
+BR-00203,False,
+BR-00204,False,
+BR-00205,False,
+BR-00206,False,
+BR-00207,False,
+BR-00208,False,
+BR-00209,False,
+BR-00210,False,
+BR-00211,False,
+BR-00212,False,
+BR-00213,False,
+BR-00214,False,
+BR-00215,False,
+BR-00216,False,
+BR-00217,False,
+BR-00218,False,
+BR-00219,False,
+BR-00220,True,Missing Field
+BR-00221,False,
+BR-00222,False,
+BR-00223,False,
+BR-00224,False,
+BR-00225,False,
+BR-00226,False,
+BR-00227,False,
+BR-00228,False,
+BR-00229,True,Duplicate Lot Number
+BR-00230,False,
+BR-00231,False,
+BR-00232,True,Date Out of Sequence
+BR-00233,False,
+BR-00234,False,
+BR-00235,False,
+BR-00236,False,
+BR-00237,False,
+BR-00238,False,
+BR-00239,False,
+BR-00240,False,
+BR-00241,False,
+BR-00242,False,
+BR-00243,False,
+BR-00244,False,
+BR-00245,False,
+BR-00246,False,
+BR-00247,False,
+BR-00248,False,
+BR-00249,False,
+BR-00250,True,Missing Signature
+BR-00251,False,
+BR-00252,False,
+BR-00253,False,
+BR-00254,False,
+BR-00255,False,
+BR-00256,False,
+BR-00257,False,
+BR-00258,False,
+BR-00259,True,Missing Signature
+BR-00260,False,
+BR-00261,False,
+BR-00262,False,
+BR-00263,True,Missing Signature
+BR-00264,False,
+BR-00265,False,
+BR-00266,False,
+BR-00267,False,
+BR-00268,True,Date Out of Sequence
+BR-00269,True,Quantity Out of Tolerance
+BR-00270,False,
+BR-00271,False,
+BR-00272,False,
+BR-00273,False,
+BR-00274,False,
+BR-00275,False,
+BR-00276,False,
+BR-00277,False,
+BR-00278,False,
+BR-00279,False,
+BR-00280,False,
+BR-00281,False,
+BR-00282,False,
+BR-00283,True,Unauthorized Operator Initials
+BR-00284,False,
+BR-00285,True,Missing Signature
+BR-00286,False,
+BR-00287,False,
+BR-00288,False,
+BR-00289,False,
+BR-00290,False,
+BR-00291,False,
+BR-00292,False,
+BR-00293,False,
+BR-00294,False,
+BR-00295,False,
+BR-00296,False,
+BR-00297,False,
+BR-00298,False,
+BR-00299,False,
+BR-00300,False,
+BR-00301,False,
+BR-00302,False,
+BR-00303,True,Quantity Out of Tolerance
+BR-00304,False,
+BR-00305,False,
+BR-00306,False,
+BR-00307,False,
+BR-00308,True,Missing Signature
+BR-00309,True,Missing Field
+BR-00310,False,
+BR-00311,False,
+BR-00312,False,
+BR-00313,False,
+BR-00314,True,Unauthorized Operator Initials
+BR-00315,False,
+BR-00316,False,
+BR-00317,False,
+BR-00318,False,
+BR-00319,True,Quantity Out of Tolerance
+BR-00320,False,
+BR-00321,False,
+BR-00322,True,Duplicate Lot Number
+BR-00323,False,
+BR-00324,False,
+BR-00325,False,
+BR-00326,False,
+BR-00327,True,Date Out of Sequence
+BR-00328,True,Unauthorized Operator Initials
+BR-00329,False,
+BR-00330,False,
+BR-00331,False,
+BR-00332,False,
+BR-00333,False,
+BR-00334,False,
+BR-00335,False,
+BR-00336,True,Date Out of Sequence
+BR-00337,False,
+BR-00338,False,
+BR-00339,False,
+BR-00340,False,
+BR-00341,False,
+BR-00342,False,
+BR-00343,False,
+BR-00344,False,
+BR-00345,True,Unauthorized Operator Initials
+BR-00346,False,
+BR-00347,False,
+BR-00348,False,
+BR-00349,False,
+BR-00350,False,
+BR-00351,True,Date Out of Sequence
+BR-00352,True,Unauthorized Operator Initials
+BR-00353,False,
+BR-00354,True,Duplicate Lot Number
+BR-00355,True,Quantity Out of Tolerance
+BR-00356,True,Missing Signature
+BR-00357,True,Quantity Out of Tolerance
+BR-00358,False,
+BR-00359,False,
+BR-00360,False,
+BR-00361,False,
+BR-00362,False,
+BR-00363,False,
+BR-00364,False,
+BR-00365,False,
+BR-00366,False,
+BR-00367,False,
+BR-00368,False,
+BR-00369,False,
+BR-00370,True,Unauthorized Operator Initials
+BR-00371,False,
+BR-00372,True,Duplicate Lot Number
+BR-00373,False,
+BR-00374,False,
+BR-00375,True,Quantity Out of Tolerance
+BR-00376,False,
+BR-00377,True,Quantity Out of Tolerance
+BR-00378,True,Quantity Out of Tolerance
+BR-00379,False,
+BR-00380,True,Unauthorized Operator Initials
+BR-00381,False,
+BR-00382,True,Duplicate Lot Number
+BR-00383,False,
+BR-00384,False,
+BR-00385,False,
+BR-00386,False,
+BR-00387,False,
+BR-00388,True,Unauthorized Operator Initials
+BR-00389,False,
+BR-00390,True,Quantity Out of Tolerance
+BR-00391,True,Date Out of Sequence
+BR-00392,True,Duplicate Lot Number
+BR-00393,False,
+BR-00394,False,
+BR-00395,False,
+BR-00396,False,
+BR-00397,False,
+BR-00398,True,Missing Signature
+BR-00399,False,
+BR-00400,False,
+BR-00401,False,
+BR-00402,False,
+BR-00403,True,Date Out of Sequence
+BR-00404,False,
+BR-00405,False,
+BR-00406,False,
+BR-00407,False,
+BR-00408,False,
+BR-00409,False,
+BR-00410,False,
+BR-00411,False,
+BR-00412,True,Date Out of Sequence
+BR-00413,False,
+BR-00414,False,
+BR-00415,True,Unauthorized Operator Initials
+BR-00416,False,
+BR-00417,False,
+BR-00418,False,
+BR-00419,False,
+BR-00420,False,
+BR-00421,False,
+BR-00422,False,
+BR-00423,False,
+BR-00424,False,
+BR-00425,True,Duplicate Lot Number
+BR-00426,False,
+BR-00427,False,
+BR-00428,False,
+BR-00429,False,
+BR-00430,False,
+BR-00431,False,
+BR-00432,False,
+BR-00433,False,
+BR-00434,False,
+BR-00435,False,
+BR-00436,False,
+BR-00437,False,
+BR-00438,False,
+BR-00439,False,
+BR-00440,False,
+BR-00441,False,
+BR-00442,False,
+BR-00443,False,
+BR-00444,False,
+BR-00445,False,
+BR-00446,False,
+BR-00447,False,
+BR-00448,True,Missing Field
+BR-00449,False,
+BR-00450,False,
+BR-00451,False,
+BR-00452,True,Unauthorized Operator Initials
+BR-00453,False,
+BR-00454,False,
+BR-00455,True,Duplicate Lot Number
+BR-00456,False,
+BR-00457,True,Duplicate Lot Number
+BR-00458,True,Missing Field
+BR-00459,False,
+BR-00460,False,
+BR-00461,False,
+BR-00462,False,
+BR-00463,False,
+BR-00464,False,
+BR-00465,False,
+BR-00466,True,Missing Signature
+BR-00467,False,
+BR-00468,False,
+BR-00469,True,Quantity Out of Tolerance
+BR-00470,False,
+BR-00471,False,
+BR-00472,False,
+BR-00473,False,
+BR-00474,False,
+BR-00475,False,
+BR-00476,False,
+BR-00477,True,Date Out of Sequence
+BR-00478,False,
+BR-00479,False,
+BR-00480,False,
+BR-00481,False,
+BR-00482,True,Unauthorized Operator Initials
+BR-00483,False,
+BR-00484,False,
+BR-00485,True,Unauthorized Operator Initials
+BR-00486,False,
+BR-00487,False,
+BR-00488,False,
+BR-00489,False,
+BR-00490,True,Date Out of Sequence
+BR-00491,False,
+BR-00492,True,Missing Signature
+BR-00493,False,
+BR-00494,False,
+BR-00495,False,
+BR-00496,False,
+BR-00497,True,Date Out of Sequence
+BR-00498,False,
+BR-00499,False,
+BR-00500,False,
+BR-00501,False,
+BR-00502,False,
+BR-00503,False,
+BR-00504,True,Quantity Out of Tolerance
+BR-00505,False,
+BR-00506,False,
+BR-00507,False,
+BR-00508,False,
+BR-00509,False,
+BR-00510,False,
+BR-00511,True,Unauthorized Operator Initials
+BR-00512,False,
+BR-00513,False,
+BR-00514,False,
+BR-00515,True,Missing Field
+BR-00516,False,
+BR-00517,True,Missing Signature
+BR-00518,False,
+BR-00519,False,

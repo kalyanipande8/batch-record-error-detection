@@ -1,0 +1,7 @@
+error_class,n_records,n_caught,recall
+Unauthorized Operator Initials,20,20,1.0
+Missing Signature,15,15,1.0
+Missing Field,10,10,1.0
+Quantity Out of Tolerance,16,16,1.0
+Date Out of Sequence,18,18,1.0
+Duplicate Lot Number,14,14,1.0
